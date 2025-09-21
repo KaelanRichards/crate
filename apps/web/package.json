@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint .",
     "test": "vitest",
-    "seed:categories": "tsx scripts/seed-categories.ts"
+    "seed:categories": "node scripts/seed-categories.mjs"
   },
   "dependencies": {
     "@crate/core": "workspace:*",
@@ -16,6 +16,7 @@
     "@tanstack/react-query": "5.89.0",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
+    "dotenv": "17.2.1",
     "drizzle-orm": "0.44.5",
     "got": "14.4.7",
     "lucide-react": "0.544.0",
@@ -36,7 +37,7 @@
     "eslint-config-next": "15.5.3",
     "postcss": "8.5.6",
     "tailwindcss": "4.1.13",
-    "tsx": "4.20.3",
+    "tsx": "4.20.5",
     "typescript": "5.9.2",
     "vitest": "3.2.4"
   }

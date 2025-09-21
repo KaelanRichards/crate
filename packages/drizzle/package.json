@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "generate": "drizzle-kit generate:pg",
-    "migrate": "drizzle-kit migrate:pg"
+    "generate": "drizzle-kit generate",
+    "migrate": "drizzle-kit migrate"
   },
   "dependencies": {
     "dotenv": "17.2.1"

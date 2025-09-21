@@ -13,6 +13,7 @@
     "@crate/core": "workspace:*",
     "ajv": "8.17.1",
     "cheerio": "1.1.2",
+    "dotenv": "17.2.1",
     "drizzle-orm": "0.44.5",
     "got": "14.4.7",
     "pg": "8.16.3",

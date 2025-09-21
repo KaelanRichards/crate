@@ -28,7 +28,7 @@ Collect anything. Find everything.
    pnpm stack:logs
    ```
 
-   The database is exposed at `postgres://crate:crate@localhost:5432/crate`.
+   The database is exposed at `postgres://crate:crate@localhost:5433/crate` (change the host port in `docker-compose.yml` if 5433 is in use).
 
 3. Configure environment variables:
 
@@ -37,10 +37,10 @@ Collect anything. Find everything.
    cp apps/worker/.env.example apps/worker/.env.local
    ```
 
-4. Run migrations and seed starter categories:
+4. Run migrations and seed starter categories (ensure `DATABASE_URL` is set, matching your `.env` files):
 
    ```bash
-   pnpm -C packages/drizzle drizzle-kit migrate
+   DATABASE_URL=postgres://crate:crate@localhost:5433/crate pnpm --filter @crate/drizzle migrate
    pnpm --dir apps/web seed:categories
    ```
 
