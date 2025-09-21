@@ -1,0 +1,23 @@
+{
+  "name": "crate",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@8.15.6",
+  "engines": {
+    "node": ">=18.17",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev:web": "pnpm --dir apps/web dev",
+    "dev:worker": "pnpm --dir apps/worker dev",
+    "stack:up": "docker compose up -d",
+    "stack:down": "docker compose down --volumes",
+    "stack:logs": "docker compose logs -f postgres",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "4.1.13"
+  }
+}

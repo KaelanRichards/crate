@@ -1,0 +1,21 @@
+{
+  "name": "@crate/core",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts",
+    "./types": "./src/types.ts"
+  },
+  "peerDependencies": {
+    "drizzle-orm": ">=0.44.5"
+  },
+  "devDependencies": {
+    "drizzle-orm": "0.44.5",
+    "typescript": "5.9.2"
+  }
+}
